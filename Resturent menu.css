@@ -1,0 +1,71 @@
+/* Reset default spacing */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Georgia, serif;
+  background: #f3f7f2;
+  color: #1f2d24;
+  line-height: 1.5;
+}
+
+header {
+  background: #14503a;
+  color: #ffffff;
+  text-align: center;
+  padding: 48px 16px 24px;
+  border-bottom: 8px solid #f2b417;
+}
+
+header h1 { font-size: 3rem; }
+
+/* Flexbox places the links in a row */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  border: 1px solid #f2b417;
+  border-radius: 20px;
+  padding: 6px 16px;
+}
+
+nav a:hover, nav a:focus { background: #f2b417; color: #1f2d24; }
+
+main { max-width: 700px; margin: 0 auto; padding: 16px; }
+
+section { margin-top: 32px; }
+
+h2 {
+  color: #14503a;
+  border-bottom: 3px solid #f2b417;
+  padding-bottom: 4px;
+}
+
+ul { list-style: none; }
+
+/* Grid: name on the left, price on the right */
+li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 16px;
+  padding: 12px 8px;
+  border-bottom: 1px dashed #9bb5a4;
+}
+
+li:hover { background: #ffffff; }
+
+li h3 { font-size: 1.15rem; }
+
+li span { font-weight: bold; color: #a3360f; }
+
+li p { grid-column: 1 / -1; color: #526158; }
+
+footer { text-align: center; padding: 24px; margin-top: 32px; background: #14503a; color: #ffffff; }
